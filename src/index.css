@@ -1,0 +1,45 @@
+*{
+  margin: 0;
+}
+.navbar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgb(4, 4, 71);
+  padding: 20px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 15px;
+}
+.navbar h4{
+  color: white;
+  font-weight: bold;
+}
+#card{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+#card div{
+  box-shadow: 3px 4px 5px gray;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  background-color: rgb(106, 181, 234);
+}
+#card1{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+#card1 div{
+  box-shadow: 3px 4px 5px gray;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+}
