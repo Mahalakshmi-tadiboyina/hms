@@ -1,26 +1,91 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> b19047e1a7d95225367d793771d848fa9c18767a
-# React + Vite
+# Hospital Management System (HMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based Hospital Management System developed using React to provide a simple and user-friendly interface for managing hospital-related activities.
 
-Currently, two official plugins are available:
+##Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The Hospital Management System (HMS) is designed to simplify hospital operations through an organized web interface. It aims to make hospital management easier, faster, and more efficient.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User-friendly interface
+- Responsive design
+- Organized hospital management dashboard
+- Easy navigation
+- Modern React-based frontend
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-<<<<<<< HEAD
-=======
-# hms
->>>>>>> 058a4359cee108c2665ec3c3e05db68d1f4109f3
-=======
->>>>>>> b19047e1a7d95225367d793771d848fa9c18767a
+- **Frontend:** React.js
+- **Programming Language:** JavaScript
+- **Styling:** CSS
+- **Build Tool:** Vite
+- **Version Control:** Git & GitHub
+
+## Project Structure
+
+```text
+lms/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Mahalakshmi-tadiboyina/hms.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd hms
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open in your browser**
+
+Visit the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173/
+```
+
+## Screenshots
+
+Add your project screenshots here to showcase the application.
+
+## Repository
+
+GitHub: [https://github.com/Mahalakshmi-tadiboyina/hms]
+
+## Developer
+
+**Maha Lakshmi Tadiboyina**
+
+- GitHub: [Maha Lakshmi Tadiboyina]([https://github.com/Mahalakshmi-tadiboyina])
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
