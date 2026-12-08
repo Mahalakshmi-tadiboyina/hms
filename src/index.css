@@ -29,8 +29,8 @@
   box-shadow: 3px 4px 5px gray;
   padding: 30px;
   border-radius: 10px;
-  width: 300px;
-  background-color: rgb(106, 181, 234);
+  width: 400px;
+  background-color: rgb(178, 181, 183);
 }
 #card1{
   display: flex;
